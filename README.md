@@ -54,5 +54,3 @@ Kesimpulan Tingkat Keparahan Temuan: Bug IDOR / BOLA pada endpoint `/rest/basket
 - OWASP Testing Guide: Testing for Insecure Direct Object References (IDOR) (https://owasp.org/www-project-web-security-testing-guide/latest/4-Web_Application_Security_Testing/05-Authorization_Testing/04-Testing_for_Insecure_Direct_Object_References)
 - Dokumentasi OWASP Juice Shop (https://pwning.owasp-juice.shop/)
 ```[cite: 20, 21, 22, 23, 24, 25, 26, 27, 28]
-
-Mau lanjutkan ke pengujian endpoint lain atau merapikan bagian tertentu dari laporan ini bro?
