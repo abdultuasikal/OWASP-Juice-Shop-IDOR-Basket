@@ -46,14 +46,6 @@ Kerentanan ini terjadi karena aplikasi menyediakan akses langsung ke objek keran
 * **Akses Data Keranjang Pengguna Lain:** Penyerang dengan akun terautentikasi dapat melakukan enumerasi *integer* secara berurutan pada parameter `{id}` untuk mengintip daftar produk, kuantitas, dan metadata keranjang belanja milik seluruh pengguna lain.
 * **Pijakan Eksploitasi Lanjutan:** Pemaparan struktur data internal dan ID objek pengguna berpotensi dimanfaatkan untuk memetakan akun aktif atau menguji kelemahan kontrol otorisasi serupa pada *endpoint* transaksi, riwayat pesanan, maupun profil pengguna.
 
----
-
-## Rekomendasi Mitigasi
-
-* **Terapkan Validasi Kepemilikan di Sisi Server:** Sebelum mengembalikan data keranjang belanja, server wajib memverifikasi bahwa nilai `{id}` pada parameter URL cocok dengan klaim identitas keranjang (`bid`) atau `UserId` yang terikat pada sesi/token JWT pengguna yang sedang login.
-* **Gunakan Identifier Acak (UUID/GUID):** Pertimbangkan penggunaan *Universally Unique Identifier* (UUID v4) yang sulit ditebak sebagai pengganti ID *integer* berurutan (*sequential ID*) untuk meminimalkan risiko enumerasi objek secara otomatis.
-
----
 
 ## Log Bukti Visual
 
